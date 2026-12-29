@@ -2,6 +2,8 @@
 
 ### All vignettes
 
+- [GDAL's C and C++ interfaces, and what SWIG
+  does](https://rgdal-dev.github.io/GDAL7/articles/c-cpp-swig.md):
 - [Icechunk: versioned Zarr through
   GDAL](https://rgdal-dev.github.io/GDAL7/articles/icechunk.md):
 - [Multidimensional
