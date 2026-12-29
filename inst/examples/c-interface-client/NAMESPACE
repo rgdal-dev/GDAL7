@@ -1,0 +1,3 @@
+useDynLib(gdal7client)
+importFrom(GDAL7, gdal7_config)
+export(client_has, client_layer_count, client_read, client_transform, client_version)

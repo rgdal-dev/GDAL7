@@ -84,3 +84,33 @@ gdal_release <- function() {
   info <- GDAL7_gdal_version()
   stats::setNames(info, c("release", "date", "version"))
 }
+
+#' Which GDAL this GDAL7 carries or uses
+#'
+#' **Discussion draft: names and contents may change.** GDAL7 can hold its own
+#' copy of GDAL (vendored) or use one installed on the system (adaptive). This
+#' reports which, by looking at the code that is loaded, together with what
+#' another package would need to know to share it.
+#'
+#' With an adaptive build GDAL can be upgraded after GDAL7 was compiled. When
+#' `gdal_build` and `gdal_runtime` differ, [gdal7_capabilities()] and the
+#' `c_api_available` count still describe the build.
+#'
+#' @return A named list:
+#'   * `mode`: `"vendored"`, `"adaptive"`, or `NA` if it cannot be told
+#'   * `library`: the file GDAL's code was loaded from
+#'   * `gdal_build`, `gdal_runtime`: GDAL's version when GDAL7 was compiled,
+#'     and now
+#'   * `proj_runtime`: PROJ's version now
+#'   * `gdal_data`: the `GDAL_DATA` option, or `NA` if GDAL uses its default
+#'   * `proj_data`: the folders PROJ searches
+#'   * `drivers`: how many drivers are registered
+#'   * `c_api_version`: the version of the C interface for other packages
+#'   * `c_api_offered`, `c_api_available`: how many GDAL functions that
+#'     interface covers, and how many of them this build provides
+#' @examples
+#' str(gdal7_config())
+#' @export
+gdal7_config <- function() {
+  GDAL7_config()
+}
