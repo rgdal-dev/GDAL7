@@ -179,7 +179,6 @@ reference:
   contents:
   - gdal_config
   - gdal7_capabilities
-  - gdal7_config
   - gdal_release
   - gdal_constants
   - gdal_data_types

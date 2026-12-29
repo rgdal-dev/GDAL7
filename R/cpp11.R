@@ -24,10 +24,6 @@ GDAL7_gdal_version <- function() {
   .Call(`_GDAL7_GDAL7_gdal_version`)
 }
 
-GDAL7_config <- function() {
-  .Call(`_GDAL7_GDAL7_config`)
-}
-
 GDAL7_integer_constants <- function() {
   .Call(`_GDAL7_GDAL7_integer_constants`)
 }
