@@ -27,7 +27,6 @@ source("data-raw/api_model.R")
 source("data-raw/generate_cpp11.R")
 source("data-raw/generate_s7.R")
 source("data-raw/generate_constants.R")
-source("data-raw/generate_c_api.R")
 
 # =============================================================================
 # The API model
@@ -105,8 +104,6 @@ unlink("src/GDAL7_majorobject.cpp")
 unlink("src/GDAL7_dataset.cpp")
 unlink("src/GDAL7_constants.cpp")
 unlink("src/GDAL7_capabilities.cpp")
-unlink("src/GDAL7_c_api.cpp")
-unlink("inst/include/gdal7_api.h")
 
 # =============================================================================
 # Classes
@@ -164,13 +161,6 @@ generate_constants_file(model, "src/GDAL7_constants.cpp", symbol_versions)
 
 message("=== Generating capabilities ===")
 generate_capabilities_file(capabilities, "src/GDAL7_capabilities.cpp")
-
-# =============================================================================
-# C interface for other packages (discussion draft)
-# =============================================================================
-
-message("=== Generating the C interface ===")
-generate_c_api_files(read_c_api(), "src/GDAL7_c_api.cpp", "inst/include/gdal7_api.h")
 
 # =============================================================================
 # cpp11 registration
