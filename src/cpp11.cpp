@@ -47,13 +47,6 @@ extern "C" SEXP _GDAL7_GDAL7_gdal_version() {
     return cpp11::as_sexp(GDAL7_gdal_version());
   END_CPP11
 }
-// GDAL7_config.cpp
-list GDAL7_config();
-extern "C" SEXP _GDAL7_GDAL7_config() {
-  BEGIN_CPP11
-    return cpp11::as_sexp(GDAL7_config());
-  END_CPP11
-}
 // GDAL7_constants.cpp
 integers GDAL7_integer_constants();
 extern "C" SEXP _GDAL7_GDAL7_integer_constants() {
@@ -1306,7 +1299,6 @@ static const R_CallMethodDef CallEntries[] = {
     {"_GDAL7_GDAL7_capabilities",                         (DL_FUNC) &_GDAL7_GDAL7_capabilities,                         0},
     {"_GDAL7_GDAL7_close",                                (DL_FUNC) &_GDAL7_GDAL7_close,                                1},
     {"_GDAL7_GDAL7_color_interpretations",                (DL_FUNC) &_GDAL7_GDAL7_color_interpretations,                0},
-    {"_GDAL7_GDAL7_config",                               (DL_FUNC) &_GDAL7_GDAL7_config,                               0},
     {"_GDAL7_GDAL7_config_options",                       (DL_FUNC) &_GDAL7_GDAL7_config_options,                       0},
     {"_GDAL7_GDAL7_create",                               (DL_FUNC) &_GDAL7_GDAL7_create,                               7},
     {"_GDAL7_GDAL7_create_copy",                          (DL_FUNC) &_GDAL7_GDAL7_create_copy,                          6},
@@ -1454,11 +1446,8 @@ static const R_CallMethodDef CallEntries[] = {
 };
 }
 
-void GDAL7_register_c_api(DllInfo* dll);
-
 extern "C" attribute_visible void R_init_GDAL7(DllInfo* dll){
   R_registerRoutines(dll, NULL, CallEntries, NULL, NULL);
   R_useDynamicSymbols(dll, FALSE);
-  GDAL7_register_c_api(dll);
   R_forceSymbols(dll, TRUE);
 }

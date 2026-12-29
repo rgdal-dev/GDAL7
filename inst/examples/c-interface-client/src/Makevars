@@ -1,3 +1,0 @@
-# GDAL's headers, and no GDAL library.
-CXX_STD = CXX17
-PKG_CPPFLAGS = `gdal-config --cflags`
