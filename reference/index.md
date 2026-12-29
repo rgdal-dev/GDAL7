@@ -270,6 +270,8 @@ them for one expression and restores them afterwards.
   : GDAL's configuration options
 - [`gdal7_capabilities()`](https://rgdal-dev.github.io/GDAL7/reference/gdal7_capabilities.md)
   : What this build of GDAL7 can reach
+- [`gdal7_config()`](https://rgdal-dev.github.io/GDAL7/reference/gdal7_config.md)
+  : Which GDAL this GDAL7 carries or uses
 - [`gdal_release()`](https://rgdal-dev.github.io/GDAL7/reference/gdal_release.md)
   : The GDAL library GDAL7 is running against
 - [`gdal_constants()`](https://rgdal-dev.github.io/GDAL7/reference/gdal_constants.md)

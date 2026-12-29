@@ -43,9 +43,9 @@ root <- get_root_group(ds)
 root
 #> <GDALGroup>
 #>   Name: /
-#>   Arrays (4): lat, time, temperature, lon
+#>   Arrays (4): time, lon, temperature, lat
 root@mdarray_names
-#> [1] "lat"         "time"        "temperature" "lon"
+#> [1] "time"        "lon"         "temperature" "lat"
 root@group_names
 #> character(0)
 ```
